@@ -13,7 +13,7 @@ Go to http://www.eclipse.org/egit/download/ and find the latest distribution of 
 
 ## 2. Install SnakeApp
 
-In an Eclipse application, click on "File > Import...". If EGit is properly installed, you should see a "Git" folder. Inside of it should be a "Projects from Git" option. Click that and hit next.
+In Eclipse, click on "File > Import...". If EGit is properly installed, you should see a "Git" folder with a "Projects from Git" option. Click that and hit next.
 
 Now you should be able to select Clone URI or Existing Local Repository. Hit Clone URI and click next.
 
