@@ -1,4 +1,4 @@
-# Installation instructions:
+# Installation instructions (Eclipse):
 
 ## 1. Install EGit. 
 
@@ -24,3 +24,8 @@ Select the master branch and hit next.
 Create a directory to store your new project.
 
 You're done!
+
+# Other Platforms
+Although this repository will always contain the source code for SnakeApp for Eclipse users, a JAR file will be periodically released to allow SnakeApp to work on all Java development software.
+
+
