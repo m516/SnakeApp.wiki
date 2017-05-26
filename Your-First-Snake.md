@@ -18,3 +18,19 @@ Create a library containing the JAR file.  Right-click the project and click Bui
 Add the JAR file to it and exit the library editor.
 
 ![Adding the JAR file](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/09.PNG)
+
+Create a new class that will initialize the application.  I named mine Runner.java.  It only needs the following code to start the application:
+
+    import snakeApp.AppManager;
+    public class Runner {
+    	public static void main(String[] args) {
+    		AppManager.init();
+    	}
+    }
+
+If everything works, the application should look similar to this:
+![It works!](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/13.PNG)
+
+Create a new class that will eventually add the snakes to the application.  To manage snakes, it must implement the `snakeApp.SnakeConfigurationManager` interface.  I named mine AppConfig.
+![Creating the snake configuration manager](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/15.PNG)
+
