@@ -1,3 +1,8 @@
+These rules apply to any standard [SnakeServer](https://github.com/ThePowerRule/SnakeServer).  Rules may change for modified servers.
+***
+
+
+
 # Definitions:
 * LocI-a LOCation Integer, composed of an x-value and a y-value.
 * Snake-a programmed player comprised of multiple segments, or LocIs, that follow each other.
@@ -7,7 +12,7 @@
 * Wall-a piece that kills snakes upon collision
 * Arena-the area in which all snakes compete and contains snakes, walls, and fruit.
 
-# Goal: grow larger than anyone else
+# Goal: Grow larger than anyone else.
 
 # Rules:
 1. All snakes can only move left, right, up or down.
