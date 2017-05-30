@@ -1,10 +1,14 @@
 # Your First Snake!
 
-To start your first snake, you must need to download the most recent executable JAR file located in the [Releases](https://github.com/ThePowerRule/SnakeApp/releases) tab.  Check to see if it works by double-clicking it.  It should open a window with a dark-gray background.
+## Creating the Snake Project From Template (Eclipse)
+Go to the most recent [release](https://github.com/ThePowerRule/SnakeApp/releases) of SnakeGame.  It contains a pre-built Eclipse project that contains the SnakeApp library, all necessary classes, and a test snake,  Unzip it and open Eclipse.  Open the project by navigating to file -> Open Existing Project, and Snake away!
+
+
+## Creating the Snake Project From Scratch
+
+To start your first snake without the template project, you must download the most recent executable JAR file located in the [Releases](https://github.com/ThePowerRule/SnakeApp/releases) tab.  Check to see if it works by double-clicking it.  It should open a window with a dark-gray background.
 
 While downloading, run Eclipse, Netbeans, or any other Java editor. The following instructions will show you how to start developing snakes in Eclipse, but most popular Java editors should work similarly.
-
-## 1. Creating the Snake Project
 Create a new project and name it appropriately.  For the sake of clarity, I named my new project SnakeGame as shown in the picture below: ![Creating your project](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/02.PNG)
 
 Drag the JAR file you downloaded over to the project: 
@@ -120,3 +124,9 @@ To add a snake to the application, switch back to AppConfig.java.  In the `addSn
     AppManager.addSnake(new TestSnake());
 
 Call `AppManager.addSnake(Snake s);` again to add more snakes.
+
+If everything works correctly, your application may look something like this:
+
+![Finished!](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/20.PNG)
+
+
