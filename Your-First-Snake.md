@@ -123,7 +123,9 @@ Its name appears as "Super Snake," it finds the nearest fruit with the `findFrui
 
 To add a snake to the application, switch back to AppConfig.java.  In the `addSnakes()` method, write this line of code:
 
+```java
     AppManager.addSnake(new TestSnake());
+```
 
 Call `AppManager.addSnake(Snake s);` again to add more snakes.
 
