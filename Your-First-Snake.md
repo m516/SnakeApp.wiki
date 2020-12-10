@@ -46,6 +46,7 @@ Create a new snake class in the same way you created the other classes.  I named
 
 Here is the source code for TestSnake:
 
+```java
     import snakeApp.*;
     public class TestSnake extends Snake {
     	int direction = 0;
@@ -116,6 +117,7 @@ Here is the source code for TestSnake:
     		return "Super Snake";
     	}
     }  
+```
 
 Its name appears as "Super Snake," it finds the nearest fruit with the `findFruit()` method, and escapes corners where possible.  Here is a screenshot of my Eclipse window at this point: ![Finished Snake Code](https://github.com/ThePowerRule/SnakeApp/blob/master/DocumentationPictures/18.PNG)
 
